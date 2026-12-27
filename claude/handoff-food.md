@@ -14,4 +14,4 @@
 - index.html은 main·develop 동일하게 유지(접속 도메인으로 개발/운영 판별)
 
 ## 미해결
-- 레포에 기록된 미완료 항목 없음
+- Cloudflare 자체 빌드(Workers Builds: food-recipe-api, food-recipe-api-dev)가 12-01부터 실패로 표시됨. 원인 미확인(로그는 Cloudflare 대시보드). 실제 배포는 GitHub Actions가 하며 12-01 성공 → 중복 연결이면 해제 검토
